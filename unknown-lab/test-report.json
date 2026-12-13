@@ -1,9 +1,9 @@
 {
-  "checks": 1551,
+  "date": "2026-12-13",
   "passed": true,
   "endpointEntries": 46,
   "activeEndpoints": 45,
   "answerBranches": 180,
-  "caseTargets": 5,
-  "scope": "Tests cover each endpoint answer branch, all answer-to-answer corrections, fraction prerequisite gating, invalidation, restoration, case routing, conflict detection and asset presence. Not an exhaustive enumeration of all multi-test histories or laboratory validation."
+  "groups": 12,
+  "scope": "General workbench: all endpoint states, preparation gating, dependent clearing, cross-group preservation, restoration, and historical reference blocking. Fixed simulation removed. Case grading tested separately; live Google deployment pending."
 }

@@ -635,4 +635,3 @@ export const groups = [
     "route": "Remaining liquid, prepared as separate test portions. Nitrite removal precedes nitrate confirmation."
   }
 ];
-export const practiceTargets = ["C1-2","C2A-3","C3B-0","C3B-3","C4-0"];

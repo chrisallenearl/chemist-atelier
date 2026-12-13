@@ -4,18 +4,6 @@
     "https://www.scribd.com/document/996695579/Qualitative-Analysis-Using-Semimicro-Methods-Gilreath-Esmarch-S-1904-1",
     "https://chem.libretexts.org/Bookshelves/Analytical_Chemistry/Supplemental_Modules_(Analytical_Chemistry)/Qualitative_Analysis/Confirmatory_Tests"
   ],
-  "practice": {
-    "targets": [
-      "Ag+",
-      "Cu2+",
-      "Fe3+",
-      "Ni2+",
-      "Ba2+"
-    ],
-    "matrix": "Hypothetical dilute aqueous nitrate salts, acidified with nitric acid. Five target cations, not five total ionic species.",
-    "compatibility": "Chemically reasonable teaching scenario by solubility reasoning; no physical mixture was prepared or experimentally validated. Avoid specifying unverified concentrations.",
-    "caution": "Nitric acid introduces nitrate; nitrate confirmation on this prepared solution cannot prove an independently unknown original anion."
-  },
   "corrections": [
     {
       "id": "C2B-antimony",
@@ -346,5 +334,6 @@
     "Negative requires valid controls.",
     "Invalidate descendant answers after earlier preparation changes.",
     "Element identification after redox is not original oxidation-state assignment."
-  ]
+  ],
+  "interface_update": "2026-12-13: general workbench only; fixed practice and simulation removed. Case Problems is a separate graded activity."
 }
